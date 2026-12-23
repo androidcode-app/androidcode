@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">AndroidCode</string>
+    <string name="control_label">AndroidCode: Control my device</string>
+    <string name="control_description">Lets the AI in AndroidCode see the screen, take screenshots, tap, swipe, type and press buttons for you while you chat. Turn it off any time in AndroidCode settings.</string>
+    <string name="adb_pairing_label">AndroidCode: ADB pairing</string>
+    <string name="adb_pairing_description">Reads the Wireless debugging pairing dialog in Settings only while you ask AndroidCode to pair ADB automatically, and taps the two Settings rows to open that dialog.</string>
+</resources>

@@ -1,0 +1,5 @@
+-keep class com.wireguard.** { *; }
+-dontwarn com.wireguard.**
+-keep class org.lsposed.hiddenapibypass.** { *; }
+-keep class rikka.shizuku.** { *; }
+-keep class moe.shizuku.** { *; }
